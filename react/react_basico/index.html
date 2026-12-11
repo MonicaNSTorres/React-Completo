@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React para iniciantes</title>
+
+    <!-- Carrega o React, React Dom e Babel -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- Don't use this in production: -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+
+    <div id="root"></div>
+
+    <script type="text/babel">
+        //é boa pratica criar um component com letra maiuscula
+        //crio um component
+        const Button = () =>{
+            return <button>Comprar</button>;
+        }
+
+        //os components serve para compor minha aplicação, posso criar vários:
+        const Nav = () =>{
+            return(
+                <div>
+                    <ul>
+                        <li>Home</li>
+                        <li>Sobre</li>
+                        <li>Contato</li>
+                    </ul>
+                </div>
+            )
+        }
+
+        //no jsx podemos usar expressões para executar o js e mostrar o valor na tela
+        const Produtos = () =>{
+            const produto1 = 'Camisa';
+            const produto2 = 'Bermuda';
+
+            //o uso de eventos diretamente acoplados nos elementos
+            function handleClick(event){
+                console.log(`Cliente comprou: ${event.target.innerText}`);
+            }
+
+
+            return(
+                <div>
+                    <button onClick={handleClick}>{produto1} - R${Math.random() * 100}</button>
+                    <button onClick={handleClick}>{produto2} - R${Math.random() * 100}</button>
+                </div>
+            )
+        }
+
+        //Hooks
+        //hooks são funções especiais de React, o useState possibilita a sincronização do estado
+        const Compras = () =>{
+            //useState é um Hook que define uma variável reativa
+            const [count, setCount] = React.useState(0);
+
+            function handleClicar(){
+                setCount(count + 1);
+            };
+
+            return(
+                <div>
+                    <button onClick={handleClicar}>Comprar: {count}</button>
+                    <p>Total: {count}</p>    
+                    <p>Preço: {count * 250}</p>  
+                </div>
+            )
+        }
+
+        const App = () => {//usando arrow function, fica a mesma coisa
+            //pra puxar o component, chamo assim:
+            return(
+            <div>
+                <Nav />
+                <h1>Teste</h1>
+                <Button />
+                <Produtos />
+                <Compras />
+            </div>
+            );
+        }
+
+        //serve para montar nossa aplicação, só uso uma vez
+        const container = document.getElementById('root');
+        const root = ReactDOM.createRoot(container);//crio o obj root, que é o obj raiz do react
+        root.render(<App />);//depois do root estabelecido, posso reenderizar meu aplicativo
+
+
+    </script>
+    
+</body>
+</html>
