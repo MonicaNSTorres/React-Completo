@@ -20,7 +20,7 @@ const App = () => {
   React.useEffect(() => {
     fetch('https://thesimpsonsapi.com/api/characters/1')
       .then((response) => {
-        response.json();
+        return response.json();
       })
       .then((json) => {
         setDados(json);
