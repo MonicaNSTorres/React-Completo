@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nome": "Vicky",
+    "pelagem": "Curta (branca com manchas pretas)",
+    "pesoKg": 2.9,
+    "sexo": "Fêmea",
+    "temperamento": "Alerta e carinhosa"
+  },
+  {
+    "id": 2,
+    "nome": "Pipoca",
+    "pelagem": "Curta (fulvo)",
+    "pesoKg": 2.1,
+    "sexo": "Fêmea",
+    "temperamento": "Curiosa e brincalhona"
+  },
+  {
+    "id": 3,
+    "nome": "Taco",
+    "pelagem": "Longa (chocolate e canela)",
+    "pesoKg": 2.6,
+    "sexo": "Macho",
+    "temperamento": "Dócil e observador"
+  },
+  {
+    "id": 4,
+    "nome": "Amora",
+    "pelagem": "Curta (preta com marcações brancas)",
+    "pesoKg": 2.4,
+    "sexo": "Fêmea",
+    "temperamento": "Apegada e ativa"
+  },
+  {
+    "id": 5,
+    "nome": "Milo",
+    "pelagem": "Longa (creme)",
+    "pesoKg": 2.8,
+    "sexo": "Macho",
+    "temperamento": "Calmo e sociável"
+  }
+]

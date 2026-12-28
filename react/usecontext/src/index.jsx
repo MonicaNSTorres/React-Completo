@@ -1,6 +1,6 @@
 import { createRoot } from 'react-dom/client'
-import Exercicio from './Exercicio'
+import ExercicioChihuahua from './exercicio/ExercicioChihuahua'
 
 createRoot(document.getElementById('root')).render(
-  <Exercicio />
+  <ExercicioChihuahua />
 )
